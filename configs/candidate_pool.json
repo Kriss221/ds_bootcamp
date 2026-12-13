@@ -1,0 +1,21 @@
+{
+  "variant": "plus_views_medium",
+  "weights": {
+    "personal": 1,
+    "i2i": 0.35,
+    "popular": 0.03
+  },
+  "retrieval_weights": {
+    "personal": 1,
+    "i2i": 0.35,
+    "popular": 0.03,
+    "coview": 0.2,
+    "transition": 0.2,
+    "expanded": 0.2
+  },
+  "protected_top_k": 10,
+  "tuning_cutoff_us": -172800000000,
+  "rank_constant": 10,
+  "view_history_days": 7,
+  "criterion": "Recall@100 on early cutoff, keeping the frozen v1 top ten unchanged"
+}

@@ -1,0 +1,11 @@
+{
+  "variant": "hybrid",
+  "weights": {
+    "personal": 1,
+    "i2i": 0.35,
+    "popular": 0.03
+  },
+  "tuning_cutoff_us": -172800000000,
+  "criterion": "NDCG@10 on positive queries; prefer first variant on a tie",
+  "rank_constant": 10
+}

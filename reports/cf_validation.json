@@ -1,0 +1,50 @@
+{
+  "previous_stepik_ndcg10": 0.15876,
+  "previous_local_ndcg10": 0.16215887691452768,
+  "selected": {
+    "selected": {
+      "trees": 250,
+      "new_weight": 0.75,
+      "fusion": "zscore",
+      "rank_constant": 10,
+      "ndcg@10": 0.17855360217223556
+    },
+    "tuning_cutoff_us": -172800000000,
+    "control_cutoff_us": -86400000000,
+    "features_recipe": "previous100 union wide_cf100; 45 point-in-time features plus five CF features",
+    "selection_note": "Tree count and fusion selected on day -2, checked on day -1; local validation reused across research iterations."
+  },
+  "control": {
+    "requests": 10000,
+    "requests_with_targets": 544,
+    "target_query_fraction": 0.0544,
+    "all_requests_zero_target_score_0": {
+      "ndcg@10": 0.009026417202095236,
+      "recall@100": 0.021806744865756237
+    },
+    "requests_with_targets_only": {
+      "ndcg@10": 0.16592678680322126,
+      "recall@100": 0.40085928062051907
+    }
+  },
+  "source_wide_cf_recall100": 0.3658792174768166,
+  "combined_pool_recall_at_most_200": 0.41719501216191585,
+  "bootstrap": {
+    "difference": 0.003767909888693562,
+    "user_clusters": 495,
+    "positive_queries": 544,
+    "samples": 2000,
+    "ci95": [
+      -0.0014402257741323663,
+      0.00911864094916561
+    ],
+    "note": "Conditional on fitted models. Does not account for iterative model/parameter selection or final-catalog activity bias."
+  },
+  "final_model_training_cutoffs_us": [
+    -345600000000,
+    -259200000000,
+    -172800000000,
+    -86400000000
+  ],
+  "test_score": null
+}

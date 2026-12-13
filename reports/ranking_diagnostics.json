@@ -1,0 +1,57 @@
+{
+  "positive_queries": 544,
+  "target_rows": 1608,
+  "macro_target_fractions": {
+    "global_unseen": 0.3084116151489149,
+    "own_unseen": 0.7159535789784809,
+    "own_seen_any": 0.2840464210215192,
+    "own_seen_14d": 0.28233336691875927,
+    "own_seen_24h": 0.22001660980135557,
+    "own_favorite_any": 0.13422790550389435,
+    "first_global_within_24h": 0.0730148967684533
+  },
+  "pools": {
+    "personal": {
+      "ndcg@10": 0.15615961776743295,
+      "recall@100": 0.27696814285107574,
+      "oracle_ndcg@10": 0.3062108790310304,
+      "queries_with_any_hit": 219
+    },
+    "contacts_i2i": {
+      "ndcg@10": 0.013321142977718898,
+      "recall@100": 0.029486441020389702,
+      "oracle_ndcg@10": 0.03379821163466251,
+      "queries_with_any_hit": 27
+    },
+    "popular": {
+      "ndcg@10": 0.007787613243645767,
+      "recall@100": 0.09578090836648145,
+      "oracle_ndcg@10": 0.10682461045861263,
+      "queries_with_any_hit": 82
+    },
+    "coview": {
+      "ndcg@10": 0.0445192503839059,
+      "recall@100": 0.1251265200694175,
+      "oracle_ndcg@10": 0.13730476805820432,
+      "queries_with_any_hit": 100
+    },
+    "expanded": {
+      "ndcg@10": 0.053380377518775085,
+      "recall@100": 0.22776059861566803,
+      "oracle_ndcg@10": 0.2502845111328976,
+      "queries_with_any_hit": 181
+    },
+    "current_pool": {
+      "ndcg@10": 0.15791636508273402,
+      "recall@100": 0.3519976886073312,
+      "oracle_ndcg@10": 0.3851317588393297,
+      "queries_with_any_hit": 267
+    },
+    "catboost": {
+      "ndcg@10": 0.16215887691452768,
+      "recall@100": 0.3519976886073312,
+      "oracle_ndcg@10": 0.3851317588393297,
+      "queries_with_any_hit": 267
+    }
+  }
+}

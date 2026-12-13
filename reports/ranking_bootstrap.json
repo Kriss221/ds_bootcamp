@@ -1,0 +1,11 @@
+{
+  "positive_queries": 544,
+  "user_clusters": 495,
+  "ndcg_delta": 0.00424251183179365,
+  "user_cluster_bootstrap_95pct": [
+    -0.0029421638235778264,
+    0.011856110324888147
+  ],
+  "bootstrap_resamples": 2000,
+  "note": "Conditional on this local split and fitted models; excludes model-selection uncertainty and catalog snapshot bias"
+}

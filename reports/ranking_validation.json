@@ -1,0 +1,17 @@
+{
+  "ranker": {
+    "requests": 10000,
+    "requests_with_targets": 544,
+    "target_query_fraction": 0.0544,
+    "all_requests_zero_target_score_0": {
+      "ndcg@10": 0.008821442904150307,
+      "recall@100": 0.019148674260238818
+    },
+    "requests_with_targets_only": {
+      "ndcg@10": 0.16215887691452768,
+      "recall@100": 0.3519976886073312
+    }
+  },
+  "previous_ndcg@10": 0.15791636508273402,
+  "improved": true
+}

@@ -1,0 +1,13 @@
+{
+  "selected": {
+    "trees": 250,
+    "new_weight": 0.75,
+    "fusion": "zscore",
+    "rank_constant": 10,
+    "ndcg@10": 0.17855360217223556
+  },
+  "tuning_cutoff_us": -172800000000,
+  "control_cutoff_us": -86400000000,
+  "features_recipe": "previous100 union wide_cf100; 45 point-in-time features plus five CF features",
+  "selection_note": "Tree count and fusion selected on day -2, checked on day -1; local validation reused across research iterations."
+}

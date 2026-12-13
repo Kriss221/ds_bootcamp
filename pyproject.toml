@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "avito-i2i"
+version = "0.1.0"
+description = "CPU baseline and time-based evaluation for Avito i2i recommendations"
+requires-python = ">=3.12"
+dependencies = ["duckdb==2.0.1", "catboost==1.2.10", "numpy==2.5.5", "pandas==3.1.2"]
+
+[tool.setuptools.packages.find]
+include = ["avito_i2i*"]
