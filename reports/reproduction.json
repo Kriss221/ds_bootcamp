@@ -1,0 +1,9 @@
+{
+  "fresh_features": true,
+  "preexisting_feature_cache_used": false,
+  "byte_identical": false,
+  "changed_requests": 3,
+  "total_requests": 31038,
+  "reason": "Numerical nondeterminism in repeated aggregations; frozen original feature snapshot supplied for exact inference.",
+  "exact_feature_snapshot": "features/final_main"
+}

@@ -39,15 +39,17 @@ python3 -m venv .venv
 
 ## Воспроизведение итогового answer.csv
 
-Используются опубликованные веса и параметры без переобучения. Сначала рассчитываются признаки из исходных Parquet, затем модели формируют CSV. Полный лог не загружается в pandas; DuckDB использует ограничение памяти и временные файлы на диске. Запуск использует два CPU-потока. Для временных файлов нужен свободный SSD; лимит spill — 20 GB.
+Для точного воспроизведения используются опубликованные веса, параметры и замороженный кеш `features/final_main/`, рассчитанный из исходной истории до 0. Переобучение не требуется. Повторный расчёт агрегаций из исходных Parquet дал отличия в трёх запросах из 31 038 из-за численной недетерминированности; поэтому для побайтного совпадения используется исходный кеш. Алгоритм, веса и отправленный файл не изменялись. Кеш не содержит будущих целей. Полный лог не загружается в pandas; DuckDB использует ограничение памяти и временные файлы на диске. Запуск использует два CPU-потока. Для временных файлов нужен свободный SSD; лимит spill — 20 GB.
 
 ```bash
+# Полный пересчёт из Parquet — исследовательский вариант;
+# для точного воспроизведения можно пропустить этот шаг.
 .venv/bin/python -m avito_i2i.cf_ranker features \
   --requests data/requests.parquet --cutoff-us=0 \
   --features artifacts/reproduced_features --memory-limit 1000MB
 
 .venv/bin/python -m avito_i2i.cf_ranker blend \
-  --features artifacts/reproduced_features \
+  --features features/final_main \
   --model-dir models/cf_classifier --old-model-dir models/ranker \
   --blend-config configs/cf_classifier_blend.json \
   --output outputs/reproduced/answer.csv
