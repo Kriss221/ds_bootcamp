@@ -1,0 +1,2 @@
+# Preserve the exact submitted CSV bytes, including CRLF line endings.
+*.csv -text
