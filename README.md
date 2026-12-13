@@ -61,6 +61,8 @@ cmp answer.csv outputs/reproduced/answer.csv
 sha256sum answer.csv outputs/reproduced/answer.csv
 ```
 
+Инференс из опубликованного снимка проверен: получен побайтно идентичный `answer.csv`. Все 20 тестов проходят. Подробности — `reports/reproduction.json`.
+
 Ожидаемая SHA-256 основного файла:
 
 ```text

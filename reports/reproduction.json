@@ -1,9 +1,22 @@
 {
-  "fresh_features": true,
-  "preexisting_feature_cache_used": false,
-  "byte_identical": false,
-  "changed_requests": 3,
-  "total_requests": 31038,
-  "reason": "Numerical nondeterminism in repeated aggregations; frozen original feature snapshot supplied for exact inference.",
-  "exact_feature_snapshot": "features/final_main"
+  "raw_parquet_recomputation": {
+    "fresh_features": true,
+    "preexisting_feature_cache_used": false,
+    "byte_identical": false,
+    "changed_requests": 3,
+    "total_requests": 31038,
+    "reason": "Numerical nondeterminism in repeated aggregations; frozen original feature snapshot supplied for exact inference.",
+    "exact_feature_snapshot": "features/final_main"
+  },
+  "frozen_snapshot_reproduction": {
+    "feature_snapshot": "features/final_main",
+    "expected_sha256": "0a915d1a7f6edb766e63d10c6867903e0cc9d6b664a13c71fa572fac9a789c89",
+    "actual_sha256": "0a915d1a7f6edb766e63d10c6867903e0cc9d6b664a13c71fa572fac9a789c89",
+    "byte_identical": true
+  },
+  "tests": {
+    "passed": 20,
+    "command": "python -m unittest discover -s tests"
+  },
+  "source_and_models_unchanged": true
 }
